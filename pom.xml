@@ -74,6 +74,7 @@
 				</configuration>
 			</plugin>
 		</plugins>
+		<finalName>jenkins-integration</finalName>
 	</build>
 
 </project>
