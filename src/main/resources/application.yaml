@@ -1,3 +1,9 @@
 spring:
   application:
     name: devops
+
+Payload URL: http://http://localhost:8080/job/jenkins-integration-pipeline/github-webhook/
+Content type: application/json
+Secret: (leave empty)
+Events: Just the push event
+
